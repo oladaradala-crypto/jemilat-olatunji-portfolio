@@ -1,14 +1,18 @@
-# Jemilat Olatunji — Redesigned Portfolio
+# Jemilat Olatunji | Portfolio
 
-Responsive, dark-navy cybersecurity portfolio.
+A responsive portfolio for full-stack development, cybersecurity and UI/UX design. Includes the verified existing portrait, Cisco certificates and project links, plus TaskFlow and Jemiverse CyberShield (in development).
 
-## Preview
-Open `index.html` with VS Code Live Server. All four pages use the same `style.css` and `script.js`.
+## Run locally
 
-## Deploy to existing GitHub repository
-1. Back up your current `My-Portfolio` folder.
-2. Copy the **contents** of this redesigned folder into your existing `My-Portfolio` folder (replace files when asked). Do not copy a `.git` folder; none is included here.
-3. Preview all pages in Live Server, including at mobile width.
-4. In GitHub Desktop, commit the changed files and Push origin.
+Open this folder in Visual Studio Code and open `index.html` with Live Server. No npm installation, build command or backend is needed.
 
-Your portrait, certificates, contact information and project links are preserved.
+## Update the existing GitHub Pages site on Windows
+
+1. Back up the existing My-Portfolio folder.
+2. Extract this ZIP. Copy the contents into the root of the existing My-Portfolio repository (the folder containing index.html). Choose Replace files when asked. Never delete or replace its hidden .git folder.
+3. Open GitHub Desktop, select jemilat-olatunji-portfolio and review the changes. Commit to main with the summary "Update professional portfolio and CV", then Push origin.
+4. Visit https://oladaradala-crypto.github.io/jemilat-olatunji-portfolio/ after GitHub Pages finishes deploying.
+
+All pages share style.css and script.js. The included CV is a public copy without a personal phone number, while the separate application CV contains the phone number. It uses the business email. The existing certificate filenames and portrait path retain their exact capitalization.
+
+TaskFlow links to the verified source repository, rather than assuming a currently working deployment. CyberShield is listed as in development, without inventing a launch or feature claims.

@@ -1,6 +1,6 @@
 # Jemilat Olatunji | Portfolio
 
-A responsive portfolio for full-stack development, cybersecurity and UI/UX design. Includes the verified existing portrait, Cisco certificates and project links, plus TaskFlow and Jemiverse CyberShield (in development).
+A responsive portfolio for full-stack engineering, cybersecurity and UI/UX design. Includes the verified existing portrait, Cisco certificates and project links, plus TaskFlow and Jemiverse CyberShield (in progress).
 
 ## Run locally
 
@@ -15,4 +15,4 @@ Open this folder in Visual Studio Code and open `index.html` with Live Server. N
 
 All pages share style.css and script.js. The included CV is a public copy without a personal phone number, while the separate application CV contains the phone number. It uses the business email. The existing certificate filenames and portrait path retain their exact capitalization.
 
-TaskFlow links to the verified source repository, rather than assuming a currently working deployment. CyberShield is listed as in development, without inventing a launch or feature claims.
+TaskFlow links to the verified source repository, rather than assuming a currently working deployment. CyberShield is listed as in progress, without inventing a launch or feature claims.
